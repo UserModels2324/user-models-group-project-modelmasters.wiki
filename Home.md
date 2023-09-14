@@ -18,14 +18,14 @@ https://doi.org/10.1371/journal.pone.0085434
 ### Competition is bad for memory (working memory and recall):
 https://doi.org/10.1002/hbm.23396 
 
-If possible, our user system can enable users to challenge friends or other learners on the platform in real time, with each person answering the same questions to inject a competitive but collaborative element. We also want to incorporate a rewards system to keep users motivated.
+If possible, our user system can enable users to challenge friends or other learners on the platform (in real time?), with each person answering the same questions to inject a competitive but collaborative element. We also want to incorporate a rewards system to keep users motivated.
 
 In terms of teaching content, we plan to teach a new language (Japanese or Chinese or Swahili). The reason we chose this is because according to [according to a study conducted in 2022](https://www.virtual-college.co.uk/resources/what-skills-do-people-around-the-world-want-to-learn-the-most#:~:text=According%20to%20the%20data%2C%20the,%2C%20Vietnam%2C%20Greece%20and%20Peru.), the most searched-for skill people want to learn worldwide is learning a new language. 
 
 In terms of study setup, if possible, we would like to translate the system into the native language of the participants. 
 
 ## Algorithm
-
+The general SlimStampen algorithm would stay the same, but we hope to include data from the competition to influence the algorithm based on supporting literature. In other words, we would like to add a competition algorithm (either with real-time competitors or to put users into a "fake" competition with computer-generated "users") which will not change the order of facts. However, we will add an easier fact if the user is falling behind in the competition. 
 
 ## Interface ideas
 
