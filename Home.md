@@ -25,7 +25,8 @@ In terms of teaching content, we plan to teach a new language (Japanese or Chine
 In terms of study setup, if possible, we would like to translate the system into the native language of the participants. 
 
 ## Algorithm
-The general SlimStampen algorithm would stay the same, but we hope to include data from the competition to influence the algorithm based on supporting literature. In other words, we would like to add a competition algorithm (either with real-time competitors or to put users into a "fake" competition with computer-generated "users") which will not change the order of facts. However, we will add an easier fact if the user is falling behind in the competition. 
+
+In a nutshell, the general SlimStampen algorithm would stay the same, but we also would be including data from the competition to influence the algorithm based on supporting literature. In other words, we would like to add a competition algorithm (either with real-time competitors or to put users into a "fake" competition with computer-generated "users") which will not change the order of facts. However, we will add an easier fact if the user is falling behind in the competition. 
 
 ## Interface ideas
 
