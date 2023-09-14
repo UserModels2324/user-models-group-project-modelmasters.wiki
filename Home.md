@@ -20,7 +20,7 @@ https://doi.org/10.1002/hbm.23396
 
 If possible, our user system can enable users to challenge friends or other learners on the platform (in real time?), with each person answering the same questions to inject a competitive but collaborative element. We also want to incorporate a rewards system (for example, Leaderboard/ Progress Bars/ Achievement Unlocks) to keep users motivated, however we are still deciding what would be the exact motivator (the reward? rate of completion?).
 
-In terms of teaching content, we plan to teach a new language (Japanese or Chinese or Swahili, also to be decided). The reason we chose this is because according to [according to a study conducted in 2022](https://www.virtual-college.co.uk/resources/what-skills-do-people-around-the-world-want-to-learn-the-most#:~:text=According%20to%20the%20data%2C%20the,%2C%20Vietnam%2C%20Greece%20and%20Peru.), the most searched-for skill people want to learn worldwide is learning a new language. 
+In terms of teaching content, we plan to teach a new language (Japanese). The reason we chose this is because according to [according to a study conducted in 2022](https://www.virtual-college.co.uk/resources/what-skills-do-people-around-the-world-want-to-learn-the-most#:~:text=According%20to%20the%20data%2C%20the,%2C%20Vietnam%2C%20Greece%20and%20Peru.), the most searched-for skill people want to learn worldwide is learning a new language. 
 
 In terms of study setup, if possible, we would like to translate the system into the native language of the participants. 
 
