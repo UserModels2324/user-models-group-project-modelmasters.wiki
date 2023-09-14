@@ -25,4 +25,5 @@ If possible, our user system can enable users to challenge friends or other lear
 
 
 ## Interface ideas
+
 Right now, we are still figuring out whether to add the competitive results (through a dashboard) during or at the end of the study.
