@@ -1,6 +1,6 @@
 # ModelMasters 
 
-## members:
+## Members:
 Bernard Renardi,
 Thies Hoffmann,
 Grace Hon,
