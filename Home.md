@@ -30,4 +30,6 @@ In a nutshell, the general SlimStampen algorithm would stay the same, but we als
 
 ## Interface ideas
 
-In terms of presentation methods, we plan to use pictures, words, and competitive/cooperative elements. At the moment, we are still figuring out whether to add the competitive results (through a dashboard) during or at the end of the study. At the beginning of the study, we would also like to ask the users if they would or would not like to learn in a competitive environment as a way to understand how competitive our user group. In addition, we can also divide our user groups based on their competitiveness level, as a way to provide them with an appropriate setting for the study (competition mode VS no competition mode)
+In terms of presentation methods, we plan to use pictures, words, and competitive/cooperative elements. At the moment, we are still figuring out whether to add the competitive results (through a dashboard) during or at the end of the study. We have to keep in mind that the effect of competition is very likely highly individual, and we are currently working on how to make use of this knowledge. Thus, at the beginning of the study, we would also like to ask the users if they would or would not like to learn in a competitive environment as a way to understand how competitive our user group. In addition, we can also divide our user groups based on their competitiveness level, as a way to provide them with an appropriate setting for the study (competition mode VS no competition mode).
+
+
