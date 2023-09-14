@@ -6,4 +6,14 @@ Thies,
 Grace Hon,
 Yara Bikowski
 
-Explain system basics, algorithm, and interface ideas.
+
+
+Explain system basics
+We want to see the influence of motivation through competition
+
+
+Algorithm
+
+
+
+Interface ideas
