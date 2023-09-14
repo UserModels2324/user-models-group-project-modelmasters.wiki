@@ -9,6 +9,7 @@ Yara Bikowski
 
 
 Explain system basics
+
 We want to see the influence of motivation through competition
 
 
