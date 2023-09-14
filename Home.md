@@ -1,6 +1,6 @@
 Welcome to the user-models-group-project-modelmasters wiki!
 
-**ModelMasters members:**
+ModelMasters members:
 Bernard,
 Thies,
 Grace Hon,
