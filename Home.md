@@ -8,13 +8,13 @@ Yara Bikowski
 
 
 
-Explain system basics
+# Explain system basics
 
 We want to see the influence of motivation through competition
 
 
-Algorithm
+# Algorithm
 
 
 Interface ideas
-Test
+
