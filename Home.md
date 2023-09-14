@@ -10,7 +10,7 @@ Yara Bikowski
 
 ## Explain system basics
 
-We want to see the influence of motivation through competition on the fact learning performance. We found some interesting papers to support our project:
+Overall, we want to see the influence of motivation through competition on the fact learning performance. We found some interesting papers to support our project:
 
 ### Competition is good for memory (e-learning platform):
 https://doi.org/10.1371/journal.pone.0085434
