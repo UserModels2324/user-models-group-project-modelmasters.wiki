@@ -18,6 +18,8 @@ https://doi.org/10.1371/journal.pone.0085434
 ### Competition is bad for memory:
 https://doi.org/10.1002/hbm.23396 
 
+If possible, our user system can enable users to challenge friends or other learners on the platform in real-time, with each person answering the same questions to inject a competitive but collaborative element. We also want to incorporate a rewards system to keep users motivated.
+
 
 ## Algorithm
 
