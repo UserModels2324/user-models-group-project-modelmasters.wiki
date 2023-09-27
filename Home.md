@@ -35,7 +35,7 @@ In terms of presentation methods, we plan to use pictures, words, and competitiv
 
 
 
-# Feedback:
+# Feedback from the presentation:
 - How will user model change the application?
 - Try to only need 1 experiment session
 - Maybe look at how competition affects performance and then withhold?
@@ -46,3 +46,8 @@ The experiment data is saved in a Database.
 Send participants reminders but have them do at least one session.
 We'll use a fake competition (easier to implement/change)
 Change ranking in competition or change how to show competition.
+
+
+Ways to handle cold users:
+- Start the study with a placement test of the language that they are about to learn
+- Assess the competitiveness of each participant
