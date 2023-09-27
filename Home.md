@@ -26,7 +26,7 @@ In terms of study setup, if possible, we would like to translate the system into
 
 ## Algorithm
 
-In a nutshell, the general SlimStampen algorithm would stay the same, but we would also include data from the competition to influence the algorithm, given that we have found literature that supports this. In other words, we would like to add a competition algorithm (either with: real-time competitors **_or_** to put users into a "fake" competition with computer-generated "users"). **(Update: We have decided to go with the latter option)** which will not change the order of facts. However, we will add an easier fact if the user is falling behind in the competition. 
+In a nutshell, the general SlimStampen algorithm would stay the same, but we would also include data from the competition to influence the algorithm, given that we have found literature that supports this. In other words, we would like to add a competition algorithm (either with: real-time competitors **_or_** to put users into a "fake" competition with computer-generated "users"). (Update: We have decided to go with the latter option) which will not change the order of facts. However, we will add an easier fact if the user is falling behind in the competition. 
 
 ## Interface ideas
 
