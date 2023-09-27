@@ -47,4 +47,5 @@ Change ranking in competition or change how to show competition.
 
 # Ways to handle cold users:
 - Start the study with a placement test of the language that they are about to learn
-- A questionnaire to assess the competitiveness of each participant
+- Literature review to identify important user information (keyword: recommendation algorithm)
+-> A questionnaire to learn about each participant (e.g., competitiveness, level of fatigue, interests, etc.)
