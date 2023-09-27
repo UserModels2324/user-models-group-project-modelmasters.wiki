@@ -26,14 +26,11 @@ In terms of study setup, if possible, we would like to translate the system into
 
 ## Algorithm
 
-In a nutshell, the general SlimStampen algorithm would stay the same, but we would also include data from the competition to influence the algorithm, given that we have found literature that supports this. In other words, we would like to add a competition algorithm (either with: real-time competitors **_or_** to put users into a "fake" competition with computer-generated "users") which will not change the order of facts. However, we will add an easier fact if the user is falling behind in the competition. 
+In a nutshell, the general SlimStampen algorithm would stay the same, but we would also include data from the competition to influence the algorithm, given that we have found literature that supports this. In other words, we would like to add a competition algorithm (either with: real-time competitors **_or_** to put users into a "fake" competition with computer-generated "users"). **(Update: We have decided to go with the latter option)** which will not change the order of facts. However, we will add an easier fact if the user is falling behind in the competition. 
 
 ## Interface ideas
 
 In terms of presentation methods, we plan to use pictures, words, and competitive/cooperative elements. At the moment, we are still figuring out whether to add the competitive results (through a dashboard) during or at the end of the study. We have to keep in mind that the effect of competition is very likely highly individual, and we are currently working on how to make use of this knowledge. Thus, at the beginning of the study, we would also like to ask the users if they would or would not like to learn in a competitive environment as a way to understand how competitive our user group. In addition, we can also divide our user groups based on their competitiveness level, as a way to provide them with an appropriate setting for the study (competition mode VS no competition mode).
-
-
-
 
 # Feedback from the presentation:
 - How will user model change the application?
@@ -48,6 +45,6 @@ We'll use a fake competition (easier to implement/change)
 Change ranking in competition or change how to show competition.
 
 
-Ways to handle cold users:
+# Ways to handle cold users:
 - Start the study with a placement test of the language that they are about to learn
-- Assess the competitiveness of each participant
+- A questionnaire to assess the competitiveness of each participant
