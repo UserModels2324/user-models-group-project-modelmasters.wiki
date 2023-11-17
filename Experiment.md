@@ -1,5 +1,5 @@
 # Experiment
-We had 9 participants for our experiment.
+We had 9 participants for our experiment. 5 of these participants were trait competitive.
 
 Before the experiment, we first asked participants to fill out a short questionnaire. 
 After they did this, we gave them access to an individual account on our website where they could do SlimStampen sessions for a week.
