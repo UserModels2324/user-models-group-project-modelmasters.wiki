@@ -10,6 +10,6 @@ From the results, we observed that there might be a positive correlation between
 However, we found that there is no significant correlation between our participants' competitiveness and toggle frequency.
 In addition, we also found no significant correlation between participants' toggle frequency and accuracy rate.
 
-We attribute the results above with three possibilities:
+We attribute the results above with two possibilities:
 1. None of our participants are really interested in learning Chinese (All participants responded 1 and 2 on the 10-point scale in terms of motivation to learn Chinese)
-2. Our participant group is too small (9 people)
+2. Maybe people are still not aware of the toggle leaderboard when they play the Chinese learning game in our experiment.
