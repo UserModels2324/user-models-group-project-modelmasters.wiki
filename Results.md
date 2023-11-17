@@ -11,6 +11,5 @@ However, we found that there is no significant correlation between our participa
 In addition, we also found no significant correlation between participants' toggle frequency and accuracy rate.
 
 We attribute the results above with three possibilities:
-1. None of our participants are really interested in learning Chinese
+1. None of our participants are really interested in learning Chinese (All participants responded 1 and 2 on the 10-point scale in terms of motivation to learn Chinese)
 2. Our participant group is too small (9 people)
-3. There are also not enough competitive people in the group (2 people)
